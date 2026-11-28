@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Joel Buddepu
 
-**B.Tech CSE student at GITAM University (2023–2027) · CGPA: 7.64**  
+**B.Tech CSE student at GITAM University (2023–2027) · CGPA: 7.79**  
 *Building full-stack web applications, local AI agent systems, and automation pipelines that run in production.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com)
