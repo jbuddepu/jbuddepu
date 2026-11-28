@@ -30,22 +30,6 @@
 
 ---
 
-### 🏆 7 Famous GitHub Badges & Achievements
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=jbuddepu&theme=onedark&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies" />
-</p>
-
-| Badge | Achievement Name | Achievement Criteria | Live Status |
-| :---: | :--- | :--- | :---: |
-| 🪪 | **GitHub PRO** | Official GitHub Student Developer Pack | 🟢 **Active** |
-| ⚡ | **Quickdraw** | Closed issue or PR within 5 minutes of opening | 🟢 **Unlocked** |
-| 🧠 | **Galaxy Brain** | 2+ Accepted answers in repository Discussions (Q&A) | 🟢 **Unlocked** |
-| 🦈 | **Pull Shark** | Pull requests authored and merged | 🟢 **Unlocked** |
-| 🎯 | **YOLO** | Pull request merged directly without review | 🟢 **Unlocked** |
-| 🤝 | **Pair Extraordinaire** | Co-authored commits on merged pull requests | 🟢 **Unlocked** |
-| 🌐 | **Open Source Contributor** | Contributed across 635,000+ ⭐ repos (`docker`, `public-apis`, `e2b`) | 🟢 **Active** |
-
 ### 📈 Engineering Activity
 
 ![Joel's GitHub Stats](https://github-readme-stats.vercel.app/api?username=jbuddepu&show_icons=true&theme=tokyonight&hide_border=true)
